@@ -29,6 +29,7 @@ time, mark, audio, video {
 
 body {
     line-height:1;
+    background-color: rgb(203, 203, 203);
 }
 
 article,aside,details,figcaption,figure,
@@ -110,8 +111,12 @@ h3 {
     text-decoration: none; 
     font-size: 20px;
     margin: 0;
-    background-color: rgb(203, 203, 203);
+    
     text-align: center;
+}
+
+.about {
+    font-size: 18px;
 }
 
 div h3 {
