@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>My Website</title>
+        <title>Emilis Oz Portfolio</title>
         <meta charset="UTF-8">
         <link rel="stylesheet" href="style.css">
     </head>
@@ -9,58 +9,66 @@
     <!-- add hero maybe? -->
 
     <body>
-        <div>
-        <h3>Language: English</h3> <!-- interactive language switch. de and eng -->
-        </div>
-        <br>
-        <br>
+        <header> 
+            <nav>
+                <div class="lang-menu">
+                    <div class="selected-lang">
+                        Language
+                        <ul>
+                            <li>
+                                <a href="indexDE.html">German</a>
+                            </li>
+                            <li>
+                                <a href="index.html">English</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav> 
+        </header>
+
+
         <h1>  Emilis Oznanskas</h1> <!-- add photo here maybe interactive? -->
         <br>
         <br>
-        <pre class="about">
+        <div class="content-wrap">
+            <section>
+                <pre class="about">
 
-                Music Technology and german
-                student interested in
-                audio hardware and 
-                signal processing and
-                electronics.
+                    Music Technology and german
+                    student interested in
+                    audio hardware and 
+                    signal processing and
+                    electronics.
 
-                Building toward a career in
-                the German audio industry.
+                    Building toward a career in
+                    the German audio industry.
 
 
-        </pre>
-
+                </pre>
+            </section>
        
 
-        <h3>    Contact</h3>
+        <article class="contact">
+            <h3>Contact</h3>
+            <br>
+                <a href="mailto:oznanskasemilis@gmail.com"
+                target="_blank" rel="noopener noreferrer">
+                Email Me
+                </a>
 
-        <a href="mailto:oznanskasemilis@gmail.com"
-        target="_blank" rel="noopener noreferrer"
-        style="color: rgb(0, 0, 255);
-        text-decoration: none; 
-        font-size: 20px;">
-            Email Me
-        </a>
-        <br>
-        <br>
-        <a href="https://github.com/EmilisOz"
-        target="_blank" rel="noopener noreferrer"
-        style="color: rgb(0, 0, 255);
-        text-decoration: none; 
-        font-size: 20px;">
-            GitHub
-        </a>
-        <br>
-        <br>
-        <a href="https://www.linkedin.com/in/emilis-oznanskas-9478673b1/"
-        target="_blank" rel="noopener noreferrer"
-        title="evil link" style="color: rgb(0, 0, 255);
-        text-decoration: none; 
-        font-size: 20px;"> 
-            Linked in
+                <a href="https://github.com/EmilisOz"
+                target="_blank" rel="noopener noreferrer">
+                GitHub
+                </a>
 
-        </a>
+                <a href="https://www.linkedin.com/in/emilis-oznanskas-9478673b1/"
+                target="_blank" rel="noopener noreferrer"> 
+                Linked in
+                </a>
+             <!-- achange to flex box,-->
+        </article>
+        </div> 
 
 
         <br>
@@ -94,6 +102,7 @@
         font-size: 20px;"> 
             Creative Projects
         </a>
+<br>
 
         <h3>    Skills</h3>
         <!-- add 'levels' of each skill as u progress-->
